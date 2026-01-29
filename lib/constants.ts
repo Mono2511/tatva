@@ -1,0 +1,2 @@
+export const INDIA_MAP_URL = "https://ik.imagekit.io/tegfbc59i/TATVA/SPICE%20MAP.png";
+export const PROJECT_LOGO = "https://ik.imagekit.io/tegfbc59i/TATVA/ChatGPT%20Image%20Dec%2017,%202025,%2012_18_09%20AM.png"
